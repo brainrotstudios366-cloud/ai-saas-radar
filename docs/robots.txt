@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://brainrotstudios366-cloud.github.io/ai-saas-radar/sitemap.xml
+Sitemap: https://0e49dae9.sibforms.com/serve/MUIFAJvyS3av6Gt1m8R3qbnBX0rg4F5q8v_YK_lEPbUzV436jkUtXGvx_BrMnQO-hHA4yvQfbSpBYm5IrxpRLyISJU46F5y9P8YbaMnSxWAKW5SalIaZeOCvJER1q30vs7LzLuDLu20MvMyki0btKyNVmoDndNYCe0AtIDybsdpiYGWHHcRFH_-1EHmWTgCOtlNswLpirYgvto4K2w==/sitemap.xml
