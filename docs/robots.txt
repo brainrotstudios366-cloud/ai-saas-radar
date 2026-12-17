@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brainrotstudios366-cloud.github.io/ai-saas-radar/sitemap.xml
